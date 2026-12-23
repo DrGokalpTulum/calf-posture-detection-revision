@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use these supplementary research materials, cite this release and the associated manuscript."
+message: "If you use these supplementary research materials, cite this archive and the associated manuscript."
 title: "Supplementary calf posture data and YOLO11 Large evaluation materials"
 type: dataset
-version: "0.1.0"
+version: "1.0.0"
 authors:
   - family-names: "Güleç"
     given-names: "Erol Emre"
@@ -13,5 +13,6 @@ authors:
   - family-names: "Tulum"
     given-names: "Gökalp"
     orcid: "https://orcid.org/0000-0003-1906-0401"
+doi: "10.5281/zenodo.25556868"
 abstract: "Retrospective same-farm image-level experiments and materials. Refer to README.md for the separate licenses and experimental scope."
 repository-code: "https://github.com/DrGokalpTulum/calf-posture-detection-revision"
